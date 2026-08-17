@@ -1,0 +1,8 @@
+# Mounted over app-project/local.properties inside the container.
+#
+# The host's local.properties names a macOS SDK path (~/Library/Android/sdk) that does
+# not exist in the image, and AGP prefers `sdk.dir` over $ANDROID_HOME — so without this
+# the containerised gate fails with "SDK location not found" even though the image has a
+# perfectly good SDK at /opt/android-sdk.
+#
+# Deliberately contains no sdk.dir, so ANDROID_SDK_ROOT from the Dockerfile wins.

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="health_rationale_title">Why Guardian asks for your health data</string>
+
+    <string name="health_rationale_body">If Guardian detects a fall, it reads your heart rate from the five minutes either side of it, and your step count from the hour before. Those two numbers help whoever comes to help you understand what happened — whether you had been walking about, and whether your heart raced afterwards.</string>
+
+    <string name="health_rationale_retention">Guardian reads them only when a fall is detected, never in the background. They are stored on this phone with the incident and are not included in the text message sent to your contacts. You can say no to this, and everything else in Guardian will keep working.</string>
+
+    <string name="incidents_map_label">Where you fell</string>
+    <string name="incidents_map_unavailable">There is no map app on this phone to show it with.</string>
+    <string name="incidents_export_title">Send a copy of this incident</string>
+    <string name="incidents_export_failed">Guardian could not prepare a copy of this incident.</string>
+
+</resources>

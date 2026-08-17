@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="monitor_channel_status_name">Stan czuwania</string>
+    <string name="monitor_channel_status_description">Ciche, stałe powiadomienie pokazujące, czy Guardian czuwa. Android wymaga go, dopóki Guardian działa.</string>
+    <string name="monitor_channel_problem_name">Guardian przestał czuwać</string>
+    <string name="monitor_channel_problem_description">Pilny alert na wypadek, gdyby Guardian nie mógł już wykryć upadku. Wyłączenie go oznacza, że nikt Ci o tym nie powie.</string>
+
+    <string name="monitor_status_monitoring">Guardian czuwa</string>
+    <string name="monitor_status_paused">Wstrzymane przez Ciebie</string>
+    <string name="monitor_status_degraded">Czuwa, ale nie w pełni</string>
+    <string name="monitor_status_problem">Guardian NIE czuwa</string>
+
+    <string name="monitor_detail_paused_by_user">Dotknij, aby wznowić</string>
+    <string name="monitor_detail_no_barometer">Ten telefon nie ma czujnika ciśnienia</string>
+
+    <string name="monitor_detail_coarse_location_only">Lokalizacja przybliżona, nie dokładna</string>
+    <string name="monitor_detail_no_vitals_source">Brak aplikacji zdrowotnej do odczytu tętna</string>
+    <string name="monitor_detail_no_gyroscope">Ten telefon nie ma czujnika obrotu</string>
+    <string name="monitor_detail_sensor_rate_capped">Ten telefon odczytuje czujnik ruchu wolno</string>
+    <string name="monitor_detail_sensor_lost">Jeden z czujników tego telefonu przestał odpowiadać</string>
+
+    <string name="monitor_detail_enabled_flag_not_saved">Guardian może nie uruchomić się sam po wyłączeniu telefonu</string>
+    <string name="monitor_detail_no_accelerometer">Guardian nie może korzystać z czujnika ruchu w tym telefonie</string>
+    <string name="monitor_detail_permission_revoked">Guardian stracił zgodę na odczyt czujnika ruchu</string>
+    <string name="monitor_detail_stream_stale">Czujnik ruchu przestał przysyłać odczyty</string>
+    <string name="monitor_detail_service_restarted">Ten telefon zatrzymał Guardiana. Został uruchomiony ponownie</string>
+    <string name="monitor_detail_start_not_allowed">Ten telefon nie pozwolił uruchomić Guardiana</string>
+    <string name="monitor_detail_monitor_failed">Guardian napotkał problem. Otwórz go</string>
+
+    <string name="monitor_detail_unknown">Otwórz Guardiana, aby zobaczyć dlaczego</string>
+
+</resources>

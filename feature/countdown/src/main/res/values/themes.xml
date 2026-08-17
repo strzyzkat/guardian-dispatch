@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <style name="Theme.Guardian.Countdown" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+
+        <item name="android:windowBackground">@color/countdown_window_background</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+
+</resources>

@@ -1,0 +1,124 @@
+{
+  "floats": {
+    "wFallImpactBand": 0.16,
+    "wFallBroadPulse": 0.18,
+    "wFallLowFrequency": 0.1,
+    "wFallCoherentRotation": 0.12,
+    "wFallPosture": 0.14,
+    "wFallAltitude": 0.08,
+    "wFallGait": 0.08,
+    "wFallImmobility": 0.08,
+    "wFallRespiration": 0.06,
+    "wDropWeightlessness": 0.18,
+    "wDropDepthRatio": 0.1,
+    "wDropThinPulse": 0.2,
+    "wDropSaturation": 0.14,
+    "wDropRebound": 0.12,
+    "wDropHighFrequency": 0.1,
+    "wDropChaoticTumble": 0.08,
+    "wDropNoGait": 0.04,
+    "wDropNoRespiration": 0.04,
+    "rampImpactPeakLoG": 2.0,
+    "rampImpactPeakHiG": 3.5,
+    "rampImpactExcessiveLoG": 12.0,
+    "rampImpactExcessiveHiG": 25.0,
+    "rampHighFreqLo": 0.15,
+    "rampHighFreqHi": 0.45,
+    "rampDropHighFreqLo": 0.2,
+    "rampDropHighFreqHi": 0.55,
+    "rampRotationLoDeg": 25.0,
+    "rampRotationHiDeg": 90.0,
+    "rampAxisWanderLoDeg": 30.0,
+    "rampAxisWanderHiDeg": 80.0,
+    "rampChaoticWanderLoDeg": 40.0,
+    "rampChaoticWanderHiDeg": 90.0,
+    "rampTumbleLoRadS": 6.0,
+    "rampTumbleHiRadS": 14.0,
+    "rampPostureLoDeg": 25.0,
+    "rampPostureHiDeg": 70.0,
+    "rampAltitudeLoM": 0.5,
+    "rampAltitudeHiM": 1.3,
+    "rampImmobilityLo": 0.6,
+    "rampImmobilityHi": 0.95,
+    "rampRespirationLo": 0.02,
+    "rampRespirationHi": 0.12,
+    "rampNoRespirationLo": 0.01,
+    "rampNoRespirationHi": 0.08,
+    "rampWeightlessLoG": 0.1,
+    "rampWeightlessHiG": 0.35,
+    "rampSaturationLo": 1.0,
+    "rampSaturationHi": 8.0,
+    "rampReboundLo": 1.0,
+    "rampReboundHi": 3.0,
+    "freefallEnterG": 0.62,
+    "freefallExitG": 0.8,
+    "deepFreefallG": 0.3,
+    "slumpTiltRateDegPerS": 60.0,
+    "slumpSvmBandG": 0.25,
+    "impactMinPeakG": 2.6,
+    "minPostureChangeDeg": 40.0,
+    "minPressureDeltaHpa": 0.09,
+    "minPressureRateHpaPerS": 0.12,
+    "immobilityAccelBandG": 0.14,
+    "immobilityGyroLimitRadS": 0.18,
+    "immobilityRequiredRatio": 0.8,
+    "fallConfidenceThreshold": 0.62,
+    "dropVetoThreshold": 0.7,
+    "minRateForPulseWidthHz": 150.0
+  },
+  "longs": {
+    "rigidPulseNanos": 12000000,
+    "humanPulseNanos": 45000000,
+    "rampThinPulseLoNanos": 6000000,
+    "rampThinPulseHiNanos": 30000000,
+    "freefallMinDurationNanos": 80000000,
+    "freefallMaxDurationNanos": 900000000,
+    "slumpMinDurationNanos": 300000000,
+    "impactSearchWindowNanos": 400000000,
+    "impactAnalysisWindowNanos": 800000000,
+    "maxPressureLagNanos": 2000000000,
+    "immobilityWindowNanos": 15000000000,
+    "immobilityEvaluationPeriodNanos": 200000000,
+    "cooldownNanos": 30000000000,
+    "heartbeatPeriodNanos": 10000000000,
+    "streamStaleNanos": 5000000000
+  },
+  "ints": {
+    "ringBufferSeconds": 30
+  },
+  "booleans": {
+    "slumpEntryEnabled": true
+  },
+  "profiles": {
+    "LOW": {
+      "floats": {
+        "freefallEnterG": 0.55,
+        "slumpTiltRateDegPerS": 90.0,
+        "impactMinPeakG": 3.2,
+        "fallConfidenceThreshold": 0.74
+      }
+    },
+    "HIGH": {
+      "floats": {
+        "freefallEnterG": 0.7,
+        "slumpTiltRateDegPerS": 50.0,
+        "impactMinPeakG": 2.1,
+        "minPostureChangeDeg": 30.0,
+        "fallConfidenceThreshold": 0.5
+      }
+    },
+    "FRAIL": {
+      "floats": {
+        "freefallEnterG": 0.78,
+        "slumpTiltRateDegPerS": 40.0,
+        "impactMinPeakG": 1.8,
+        "minPostureChangeDeg": 25.0,
+        "fallConfidenceThreshold": 0.44
+      },
+      "longs": {
+        "freefallMinDurationNanos": 50000000,
+        "immobilityWindowNanos": 12000000000
+      }
+    }
+  }
+}

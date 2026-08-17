@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="home_status_monitoring">Guardian czuwa</string>
+    <string name="home_status_paused">Wstrzymane przez Ciebie</string>
+    <string name="home_status_degraded">Czuwa, ale nie w pełni</string>
+    <string name="home_status_problem">Guardian NIE czuwa</string>
+
+    <string name="home_status_icon_monitoring">Czuwa</string>
+    <string name="home_status_icon_paused">Wstrzymane</string>
+    <string name="home_status_icon_degraded">Ostrzeżenie</string>
+    <string name="home_status_icon_problem">Nie czuwa</string>
+
+    <string name="home_paused_sub">Dotknij, aby wznowić</string>
+    <string name="home_resume">Zacznij czuwać ponownie</string>
+
+    <string name="home_last_check_never">Alarm nie był jeszcze testowany</string>
+    <string name="home_last_check">Ostatni test alarmu: %1$s</string>
+    <string name="home_battery_unknown">Zużycie baterii jeszcze niezmierzone</string>
+    <string name="home_battery">Około %1$s%% baterii na godzinę</string>
+
+    <string name="home_test_alarm">Przetestuj alarm</string>
+
+    <string name="home_selftest_no_sensors">Ten telefon nie ma czujnika ruchu, więc nie ma czego wypróbować.</string>
+    <string name="home_selftest_not_monitoring">Guardian w tej chwili nie czuwa, więc nie ma czego wypróbować.</string>
+    <string name="home_selftest_no_contacts">Guardian nie ma komu wysłać wiadomości testowej. Dodaj kontakt alarmowy i spróbuj ponownie.</string>
+
+    <string name="home_selftest_contacts_unreadable">Guardian nie może odczytać Twoich kontaktów alarmowych, więc nie ma komu wysłać wiadomości testowej.</string>
+    <string name="home_selftest_busy">Guardian zajmuje się właśnie prawdziwym alarmem. Spróbuj ponownie za chwilę.</string>
+
+    <string name="home_finish_setup">Dokończ konfigurację</string>
+
+    <string name="home_contacts">Kogo powiadomić</string>
+
+    <string name="home_history">Co się wydarzyło</string>
+
+    <string name="home_settings">Ustawienia</string>
+
+    <string name="home_reason_paused_by_user">Guardian jest wyłączony przez Ciebie.</string>
+
+    <string name="home_reason_no_vitals_source">W alarmie nie będzie Twojego tętna. Ten telefon nie ma aplikacji zdrowotnej, którą Guardian mógłby odczytać.</string>
+    <string name="home_reason_coarse_location_only">W alarmie będzie mniej więcej Twoje położenie, nie dokładne. Włącz dokładną lokalizację dla Guardiana, żeby to poprawić.</string>
+    <string name="home_reason_no_barometer">Ten telefon nie ma czujnika ciśnienia, więc Guardian gorzej odróżnia upadek od gwałtownego siadania.</string>
+    <string name="home_reason_no_gyroscope">Ten telefon nie wyczuwa obrotu, więc Guardian ma mniej przesłanek.</string>
+    <string name="home_reason_sensor_rate_capped">Ten telefon zgłasza ruch wolniej, niż Guardian by chciał.</string>
+    <string name="home_reason_sensor_lost">Jeden z czujników telefonu przestał zgłaszać odczyty.</string>
+
+    <string name="home_reason_enabled_flag_not_saved">Guardian czuwa teraz, ale nie udało się zapisać tego ustawienia. Jeśli wyłączysz ten telefon, otwórz potem Guardiana ponownie.</string>
+    <string name="home_reason_no_accelerometer">Ten telefon w ogóle nie wyczuwa ruchu, więc Guardian nie może wykrywać upadków.</string>
+    <string name="home_reason_permission_revoked">Guardian stracił potrzebne uprawnienie. Nadaj je ponownie.</string>
+    <string name="home_reason_stream_stale">Telefon przestał zgłaszać ruch.</string>
+    <string name="home_reason_service_restarted">Guardian uruchomił się ponownie i znowu czuwa.</string>
+    <string name="home_reason_start_not_allowed">Telefon nie pozwolił uruchomić Guardiana. Pomoże zgoda na działanie w tle.</string>
+    <string name="home_reason_monitor_failed">Guardian przestał działać. Powinno pomóc ponowne uruchomienie aplikacji.</string>
+
+    <string name="home_reason_contacts_unreadable">Guardian nie może odczytać Twoich kontaktów alarmowych, więc nie ma kogo powiadomić. Otwórz „Kogo powiadomić”.</string>
+
+    <string name="home_gap_no_gait_context">Guardian nie rozpozna, kiedy idziesz, więc może wziąć wyboistą jazdę za upadek.</string>
+    <string name="home_gap_no_location_in_alert">W alarmie nie będzie informacji, gdzie jesteś.</string>
+    <string name="home_gap_no_location_when_closed">W alarmie nie będzie informacji, gdzie jesteś, chyba że Guardian będzie otwarty.</string>
+    <string name="home_gap_no_vitals_in_alert">W alarmie nie będzie Twojego tętna.</string>
+
+    <string name="home_gap_no_contacts">Guardian nie ma kogo powiadomić. Dodaj osobę, żeby mógł wezwać pomoc.</string>
+    <string name="home_gap_may_be_killed">Ten telefon może wyłączyć Guardiana, żeby oszczędzać baterię.</string>
+    <string name="home_gap_sms_needs_a_tap">Guardian nie wyśle wiadomości sam — trzeba będzie dotknąć „Wyślij”.</string>
+
+</resources>

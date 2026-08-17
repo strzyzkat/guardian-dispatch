@@ -1,0 +1,13 @@
+{
+  "batteryCapacityMah": 4000.0,
+  "steadyStateBudgetPercentPerHour": 2.0,
+  "armedBurstBudgetPercentPerDay": 0.05,
+
+  "tierCurrentMa": {
+    "DORMANT": 0.8,
+    "VIGILANT": 55.0,
+    "ARMED": 140.0
+  },
+
+  "vigilantUnbatchedCurrentMa": 240.0
+}

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="speech_prompt_are_you_okay">Czy wszystko w porządku? Dotknij dużego przycisku, jeśli nic ci nie jest.</string>
+
+    <string name="alert_sms_subject_unknown">osoba, która ma przy sobie ten telefon</string>
+
+    <plurals name="alert_sms_with_location">
+        <item quantity="one">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekundy. Godzina %3$s. Lokalizacja: %4$s (dokładność %5$d m). Bateria telefonu %6$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+        <item quantity="few">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekund. Godzina %3$s. Lokalizacja: %4$s (dokładność %5$d m). Bateria telefonu %6$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+        <item quantity="many">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekund. Godzina %3$s. Lokalizacja: %4$s (dokładność %5$d m). Bateria telefonu %6$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+        <item quantity="other">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekundy. Godzina %3$s. Lokalizacja: %4$s (dokładność %5$d m). Bateria telefonu %6$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+    </plurals>
+
+    <plurals name="alert_sms_with_last_known_location">
+        <item quantity="one">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekundy. Godzina %3$s. Ostatnia znana lokalizacja: %4$s (dokładność %5$d m, może być nieaktualna). Bateria telefonu %6$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+        <item quantity="few">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekund. Godzina %3$s. Ostatnia znana lokalizacja: %4$s (dokładność %5$d m, może być nieaktualna). Bateria telefonu %6$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+        <item quantity="many">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekund. Godzina %3$s. Ostatnia znana lokalizacja: %4$s (dokładność %5$d m, może być nieaktualna). Bateria telefonu %6$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+        <item quantity="other">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekundy. Godzina %3$s. Ostatnia znana lokalizacja: %4$s (dokładność %5$d m, może być nieaktualna). Bateria telefonu %6$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+    </plurals>
+
+    <plurals name="alert_sms_without_location">
+        <item quantity="one">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekundy. Godzina %3$s. Lokalizacja niedostępna. Bateria telefonu %4$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+        <item quantity="few">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekund. Godzina %3$s. Lokalizacja niedostępna. Bateria telefonu %4$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+        <item quantity="many">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekund. Godzina %3$s. Lokalizacja niedostępna. Bateria telefonu %4$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+        <item quantity="other">ALARM GUARDIAN: możliwy upadek, %2$s nie reaguje od %1$d sekundy. Godzina %3$s. Lokalizacja niedostępna. Bateria telefonu %4$d%%. Jeśli nie możesz się z tą osobą skontaktować, sprawdź, co się dzieje, lub wezwij pomoc.</item>
+    </plurals>
+
+    <string name="alert_sms_location_update">GUARDIAN, AKTUALIZACJA alarmu z godziny %2$s dotyczącego: %1$s. Znana jest dokładniejsza lokalizacja: %3$s (dokładność %4$d m).</string>
+
+    <string name="alert_sms_verification">TEST z aplikacji Guardian: nic się nie stało. Ktoś konfiguruje wykrywanie upadków i wskazał Cię jako osobę, którą trzeba powiadomić, gdyby upadł. Nie trzeba odpowiadać — ta wiadomość sprawdza tylko, czy do Ciebie dociera.</string>
+
+    <string name="alert_sms_retraction">GUARDIAN: FAŁSZYWY ALARM. %1$s zgłasza, że nic się nie stało i pomoc nie jest potrzebna. Zignoruj alarm wysłany o godzinie %2$s.</string>
+
+    <string name="dispatch_channel_name">Alarmy ratunkowe</string>
+
+    <string name="dispatch_channel_description">Pokazywane, gdy Guardian nie może sam wysłać alarmu i prosi o wysłanie go ręcznie.</string>
+
+    <string name="dispatch_notification_title">Dotknij, aby wysłać SMS do: %1$s</string>
+
+    <string name="dispatch_notification_body">Guardian nie mógł sam wysłać tej wiadomości. Dotknij, aby ją otworzyć — będzie gotowa do wysłania.</string>
+
+    <plurals name="dispatch_undelivered_title">
+        <item quantity="one">Guardian nie dotarł do Twojego kontaktu</item>
+        <item quantity="few">Guardian nie dotarł do żadnego z Twoich %1$d kontaktów</item>
+        <item quantity="many">Guardian nie dotarł do żadnego z Twoich %1$d kontaktów</item>
+        <item quantity="other">Guardian nie dotarł do żadnego z Twoich %1$d kontaktów</item>
+    </plurals>
+
+    <string name="dispatch_undelivered_body_alarm_sounding">Alarm dźwięczy, żeby usłyszał go ktoś w pobliżu. Jeśli możesz, wezwij pomoc samodzielnie.</string>
+
+    <string name="dispatch_undelivered_body_silent">Alarm też nie zadziałał. Jeśli możesz, wezwij pomoc samodzielnie.</string>
+
+    <plurals name="dispatch_retraction_undelivered_title">
+        <item quantity="one">Jedna osoba nadal sądzi, że potrzebujesz pomocy</item>
+        <item quantity="few">%1$d osoby nadal sądzą, że potrzebujesz pomocy</item>
+        <item quantity="many">%1$d osób nadal sądzi, że potrzebujesz pomocy</item>
+        <item quantity="other">%1$d osób nadal sądzi, że potrzebujesz pomocy</item>
+    </plurals>
+    <string name="dispatch_retraction_undelivered_body">Guardian nie zdołał przekazać im, że to fałszywy alarm. Zadzwoń do nich, jeśli możesz.</string>
+</resources>

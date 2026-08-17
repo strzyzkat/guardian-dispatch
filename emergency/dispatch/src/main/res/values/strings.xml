@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="speech_prompt_are_you_okay">Are you okay? Tap the big button if you are fine.</string>
+
+    <string name="alert_sms_subject_unknown">The person carrying this phone</string>
+
+    <plurals name="alert_sms_with_location">
+        <item quantity="one">GUARDIAN ALERT: %2$s may have fallen and did not answer for %1$d second. Time %3$s. Location: %4$s (within %5$d m). Phone battery %6$d%%. If you cannot reach them, please check on them or call for help.</item>
+        <item quantity="other">GUARDIAN ALERT: %2$s may have fallen and did not answer for %1$d seconds. Time %3$s. Location: %4$s (within %5$d m). Phone battery %6$d%%. If you cannot reach them, please check on them or call for help.</item>
+    </plurals>
+
+    <plurals name="alert_sms_with_last_known_location">
+        <item quantity="one">GUARDIAN ALERT: %2$s may have fallen and did not answer for %1$d second. Time %3$s. Last known location: %4$s (within %5$d m, may be out of date). Phone battery %6$d%%. If you cannot reach them, please check on them or call for help.</item>
+        <item quantity="other">GUARDIAN ALERT: %2$s may have fallen and did not answer for %1$d seconds. Time %3$s. Last known location: %4$s (within %5$d m, may be out of date). Phone battery %6$d%%. If you cannot reach them, please check on them or call for help.</item>
+    </plurals>
+
+    <plurals name="alert_sms_without_location">
+        <item quantity="one">GUARDIAN ALERT: %2$s may have fallen and did not answer for %1$d second. Time %3$s. Location unavailable. Phone battery %4$d%%. If you cannot reach them, please check on them or call for help.</item>
+        <item quantity="other">GUARDIAN ALERT: %2$s may have fallen and did not answer for %1$d seconds. Time %3$s. Location unavailable. Phone battery %4$d%%. If you cannot reach them, please check on them or call for help.</item>
+    </plurals>
+
+    <string name="alert_sms_location_update">GUARDIAN UPDATE about the alert for %1$s at %2$s: a better location is now known — %3$s (within %4$d m).</string>
+
+    <string name="alert_sms_verification">TEST from Guardian: nothing has happened. Someone is setting up a fall detector and has chosen you as a person to tell if they fall. No reply is needed — this message is only to check that it reaches you.</string>
+
+    <string name="alert_sms_retraction">GUARDIAN: FALSE ALARM. %1$s says they are fine and does not need help. Please ignore the alert sent at %2$s.</string>
+
+    <string name="dispatch_channel_name">Emergency alerts</string>
+
+    <string name="dispatch_channel_description">Shown when Guardian could not send an alert itself and needs you to send it.</string>
+
+    <string name="dispatch_notification_title">Tap to text %1$s</string>
+
+    <string name="dispatch_notification_body">Guardian could not send this message itself. Tap to open it, ready to send.</string>
+
+    <plurals name="dispatch_undelivered_title">
+        <item quantity="one">Guardian could not reach your contact</item>
+        <item quantity="other">Guardian could not reach any of your %1$d contacts</item>
+    </plurals>
+
+    <string name="dispatch_undelivered_body_alarm_sounding">The alarm is sounding so that someone nearby can hear it. If you can, call for help yourself.</string>
+
+    <string name="dispatch_undelivered_body_silent">The alarm could not sound either. If you can, call for help yourself.</string>
+
+    <plurals name="dispatch_retraction_undelivered_title">
+        <item quantity="one">One contact still thinks you need help</item>
+        <item quantity="other">%1$d contacts still think you need help</item>
+    </plurals>
+    <string name="dispatch_retraction_undelivered_body">Guardian could not tell them it was a false alarm. Please call them if you can.</string>
+</resources>

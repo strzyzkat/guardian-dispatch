@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="contacts_headline">Who to tell</string>
+    <string name="contacts_body">If you have a bad fall, Guardian tells these people in this order. The first person on the list is told first.</string>
+    <string name="contacts_empty">Nobody yet. Add at least one person so Guardian has somebody to tell.</string>
+
+    <string name="contacts_read_failed">Guardian cannot open your contact list on this phone, so it cannot show you who is saved. Guardian is still watching for falls.</string>
+
+    <string name="contacts_write_failed">Guardian could not save that change on this phone. Guardian is still watching for falls.</string>
+
+    <string name="contacts_stale_row">%1$s\'s old number could not be deleted, and Guardian would try it first. Please delete it below.</string>
+
+    <string name="contacts_name_label">Their name</string>
+    <string name="contacts_number_label">Their mobile number</string>
+    <string name="contacts_add">Add this person</string>
+    <string name="contacts_save">Save changes</string>
+    <string name="contacts_cancel">Cancel</string>
+    <string name="contacts_back">Done</string>
+
+    <string name="contacts_remove">Remove %1$s</string>
+    <string name="contacts_edit">Change %1$s\'s details</string>
+    <string name="contacts_move_up">Move %1$s up</string>
+    <string name="contacts_move_down">Move %1$s down</string>
+    <string name="contacts_verify">Send %1$s a test message</string>
+
+    <string name="contacts_verified">Test message confirmed %1$s</string>
+    <string name="contacts_unverified">Not tested yet</string>
+    <string name="contacts_verify_short">Send a test message</string>
+
+    <string name="contacts_verify_explanation">A test message says it is only a test. Send one so you know it arrives.</string>
+
+    <string name="contacts_verify_sent">Sent. Ask them to tell you it arrived.</string>
+    <string name="contacts_verify_no_permission">Guardian is not allowed to send text messages yet. Finish setting up to allow it.</string>
+    <string name="contacts_verify_no_telephony">This phone cannot send text messages.</string>
+    <string name="contacts_verify_failed">The message did not go. Please try again.</string>
+
+</resources>

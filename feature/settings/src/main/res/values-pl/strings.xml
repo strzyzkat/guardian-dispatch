@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="settings_headline">Ustawienia</string>
+
+    <string name="settings_diagnostics_title">Diagnostyka</string>
+    <string name="settings_diagnostics_body">Szczegóły techniczne dla osoby, która pomaga Ci zajmować się tym telefonem. Nic tutaj niczego od Ciebie nie wymaga.</string>
+    <string name="settings_diagnostics_open">Otwórz diagnostykę</string>
+
+    <string name="settings_done">Gotowe</string>
+
+    <string name="settings_sensitivity_title">Jak uważnie Guardian czuwa</string>
+    <string name="settings_sensitivity_low">Niska — tylko wyraźne upadki</string>
+    <string name="settings_sensitivity_balanced">Zrównoważona — zalecana</string>
+    <string name="settings_sensitivity_high">Wysoka — wychwytuje więcej, może częściej pytać</string>
+    <string name="settings_sensitivity_frail">Dla osoby słabszej — najostrożniejsze ustawienie</string>
+    <string name="settings_sensitivity_effect">Zmiana zadziała, gdy Guardian następnym razem zacznie czuwać. Wyłącz go i włącz ponownie na ekranie głównym, żeby zadziałała od razu.</string>
+
+    <string name="settings_countdown_title">Ile masz czasu, żeby dać znać, że nic Ci nie jest</string>
+    <string name="settings_countdown_body">Po upadku Guardian odlicza, zanim kogokolwiek powiadomi. Dłuższy czas to więcej czasu na sięgnięcie po telefon.</string>
+
+    <plurals name="settings_countdown_option">
+        <item quantity="one">%1$d sekunda</item>
+        <item quantity="few">%1$d sekundy</item>
+        <item quantity="many">%1$d sekund</item>
+        <item quantity="other">%1$d sekundy</item>
+    </plurals>
+
+    <string name="settings_volume_title">Jak głośny jest alarm</string>
+    <string name="settings_volume_quiet">Cichy</string>
+    <string name="settings_volume_medium">Średni</string>
+    <string name="settings_volume_loud">Najgłośniej, jak się da</string>
+    <string name="settings_volume_body">Alarm to także sposób, w jaki ktoś w pobliżu dowiaduje się, że trzeba przyjść. Użyj „Przetestuj alarm” na ekranie głównym, żeby go usłyszeć.</string>
+
+    <string name="settings_language_title">Język</string>
+    <string name="settings_language_system">Taki, jak w telefonie</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_polish">Polski</string>
+    <string name="settings_language_body">To zmienia tylko Guardiana. Reszta telefonu zostaje bez zmian.</string>
+
+    <string name="settings_language_follows_phone">Guardian mówi w języku, na jaki ustawiony jest ten telefon. Żeby to zmienić, zmień język samego telefonu w jego ustawieniach.</string>
+
+    <string name="settings_dormancy_title">Oszczędzaj baterię, gdy telefon leży bez ruchu</string>
+    <string name="settings_dormancy_body">Guardian odpoczywa, gdy telefon leży nietknięty, i budzi się, gdy tylko się poruszy. Wyłączenie tego zużywa więcej baterii i czuwa bez przerwy.</string>
+    <string name="settings_dormancy_on">Oszczędza baterię</string>
+    <string name="settings_dormancy_off">Czuwa bez przerwy</string>
+
+    <string name="settings_privacy_title">Twoje dane</string>
+    <string name="settings_privacy_body">Wszystko, co Guardian zapisuje, zostaje w tym telefonie. Nic nie jest nigdzie wysyłane poza wiadomościami, o które sam prosisz.</string>
+    <string name="settings_delete">Usuń wszystko, co Guardian zapisał</string>
+    <string name="settings_delete_explain">To usuwa Twoje kontakty alarmowe, historię upadków i zapisy ruchu. Nie da się tego cofnąć, a Guardian przestanie czuwać.</string>
+    <string name="settings_delete_confirm">Tak, usuń wszystko</string>
+    <string name="settings_delete_cancel">Zachowaj moje dane</string>
+
+    <string name="settings_delete_done">Wszystko zostało usunięte. Guardian przestał czuwać.</string>
+    <string name="settings_delete_partial">Części nie udało się usunąć. Spróbuj jeszcze raz.</string>
+
+    <string name="settings_not_saved">Guardian nie mógł zapisać tego ustawienia na tym telefonie. Działa ono teraz, ale po wyłączeniu telefonu zostanie przywrócone poprzednie.</string>
+
+</resources>

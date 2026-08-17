@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="incidents_headline">Co się wydarzyło</string>
+    <string name="incidents_empty">Nic się nie wydarzyło. Guardian nie musiał nikogo powiadamiać.</string>
+
+    <string name="incidents_filter_all">Wszystko</string>
+
+    <string name="incidents_none_of_that_kind">Nic takiego się nie wydarzyło. Dotknij „Wszystko”, aby zobaczyć resztę.</string>
+
+    <string name="incidents_unavailable">Guardian nie może otworzyć historii na tym telefonie. Nadal czuwa nad upadkami.</string>
+
+    <plurals name="incidents_unreadable_rows">
+        <item quantity="one">Wydarzyła się jeszcze jedna rzecz, której ta wersja Guardiana nie umie pokazać.</item>
+        <item quantity="few">Wydarzyły się jeszcze %1$d rzeczy, których ta wersja Guardiana nie umie pokazać.</item>
+        <item quantity="many">Wydarzyło się jeszcze %1$d rzeczy, których ta wersja Guardiana nie umie pokazać.</item>
+        <item quantity="other">Wydarzyło się jeszcze %1$d rzeczy, których ta wersja Guardiana nie umie pokazać.</item>
+    </plurals>
+
+    <string name="incidents_could_not_open">Guardian nie mógł otworzyć tego zdarzenia. Spróbuj innego albo wróć później.</string>
+
+    <string name="incidents_back">Gotowe</string>
+
+    <string name="incidents_outcome_counting">Trwało odliczanie</string>
+    <string name="incidents_outcome_dispatched">Twoje kontakty zostały powiadomione</string>
+    <string name="incidents_outcome_cancelled">Odpowiedź: nic mi nie jest</string>
+    <string name="incidents_outcome_retracted">Odwołane jako fałszywy alarm</string>
+    <string name="incidents_outcome_refused">Trwała już obsługa innego upadku</string>
+
+    <string name="incidents_had_location">Alarm zawierał lokalizację</string>
+    <string name="incidents_no_location">Alarm nie zawierał lokalizacji</string>
+
+    <string name="incidents_reason_unknown">%1$s — nie zapisano powodu.</string>
+    <string name="incidents_reason_sent">Wiadomość poszła do: %1$s.</string>
+    <string name="incidents_reason_notification_posted">Guardian poprosił Cię o samodzielne wysłanie SMS-a do: %1$s.</string>
+    <string name="incidents_reason_alarm_started">Alarm w tym telefonie został uruchomiony.</string>
+    <string name="incidents_reason_alarm_already_sounding">Alarm w tym telefonie już się rozlegał.</string>
+    <string name="incidents_reason_refused_phone_call">Guardian nigdy nie dzwoni automatycznie, więc nie zadzwonił do: %1$s.</string>
+    <string name="incidents_reason_rate_limited">Powiadomienie o innym upadku poszło chwilę wcześniej, więc kolejne nie zostało wysłane do: %1$s.</string>
+    <string name="incidents_reason_channel_not_in_build">Guardian nie potrafi się skontaktować w sposób zapisany dla: %1$s.</string>
+    <string name="incidents_reason_sms_permission_denied">Guardian nie miał zgody na wysyłanie SMS-ów, więc wiadomość nie poszła do: %1$s.</string>
+    <string name="incidents_reason_no_telephony">Ten telefon nie może wysyłać SMS-ów, więc wiadomość nie poszła do: %1$s.</string>
+    <string name="incidents_reason_no_number_saved">Brakuje zapisanego numeru dla: %1$s, więc nie było gdzie wysłać.</string>
+    <string name="incidents_reason_send_failed">Wiadomość do: %1$s nie chciała pójść.</string>
+    <string name="incidents_reason_channel_threw">Coś poszło nie tak wewnątrz Guardiana przy powiadamianiu: %1$s.</string>
+    <string name="incidents_reason_channel_timed_out">Powiadamianie: %1$s trwało zbyt długo, więc Guardian poszedł dalej.</string>
+
+    <string name="incidents_fact_walking_before">Tuż przedtem telefon wykrył chodzenie.</string>
+    <string name="incidents_fact_fell_freely">Swobodne spadanie trwało około %1$s sekundy.</string>
+    <string name="incidents_fact_fell_a_distance">Wysokość spadku to około %1$s metra.</string>
+    <string name="incidents_fact_landed_hard">Uderzenie było mocne — około %1$s raza więcej niż zwykły ciężar.</string>
+    <string name="incidents_fact_position_changed">Pozycja zmieniła się o około %1$s stopni.</string>
+    <string name="incidents_fact_stayed_still">Potem przez około %1$s%% czasu nie było ruchu.</string>
+    <string name="incidents_fact_not_a_dropped_phone">To nie wyglądało na upuszczony telefon.</string>
+
+    <string name="incidents_detail_headline">Co się stało</string>
+    <string name="incidents_detail_headline_why">Dlaczego Guardian uznał to za upadek</string>
+    <string name="incidents_detail_headline_where">Miejsce zdarzenia</string>
+    <string name="incidents_detail_no_story">Guardian niewiele zdołał zmierzyć przy tym zdarzeniu.</string>
+
+    <string name="incidents_detail_location">Guardian ustalił położenie: %1$s (dokładność około %2$d m).</string>
+    <string name="incidents_detail_location_last_known">Ostatnie znane położenie: %1$s (dokładność około %2$d m). Pochodzi sprzed upadku, więc może być nieaktualne.</string>
+    <string name="incidents_detail_show_on_map">Pokaż to na mapie</string>
+    <string name="incidents_detail_export">Zapisz kopię tego zdarzenia</string>
+    <string name="incidents_detail_attempts">Kogo Guardian powiadomił</string>
+    <string name="incidents_detail_no_attempts">Nikt nie został o tym powiadomiony.</string>
+
+    <string name="incidents_detail_attempts_unavailable">Guardian nie może odczytać, kogo powiadomiono o tym zdarzeniu.</string>
+    <string name="incidents_detail_battery">Bateria miała wtedy %1$d%%</string>
+    <string name="incidents_detail_has_trace">Guardian zachował zapis ruchu.</string>
+    <string name="incidents_detail_retry">To była próba numer %1$d.</string>
+
+</resources>

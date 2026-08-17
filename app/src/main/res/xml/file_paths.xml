@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<paths>
+
+    <files-path name="incident-traces" path="traces/" />
+
+    <cache-path name="incident-metadata" path="export/" />
+</paths>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="countdown_channel_name">Alarm o upadku</string>
+    <string name="countdown_channel_description">Pełnoekranowy alarm pokazywany po wykryciu upadku. Wyciszenie tego kanału może sprawić, że Guardian nie zdoła Cię powiadomić.</string>
+
+    <string name="countdown_headline">Czy to był upadek?</string>
+    <string name="countdown_calling_help_in">Wzywam pomoc za</string>
+
+    <plurals name="countdown_seconds_label">
+        <item quantity="one">sekunda</item>
+        <item quantity="few">sekundy</item>
+        <item quantity="many">sekund</item>
+        <item quantity="other">sekundy</item>
+    </plurals>
+    <string name="countdown_cancel">NIC MI NIE JEST</string>
+    <string name="countdown_cancel_hint">dotknij, aby przerwać</string>
+    <string name="countdown_dispatch_now">Wezwij pomoc TERAZ</string>
+
+    <string name="countdown_answer_headline">Guardian nikogo nie powiadomił.</string>
+    <string name="countdown_answer_question">Czy to był fałszywy alarm?</string>
+    <string name="countdown_answer_false_alarm">Tak, fałszywy alarm</string>
+
+    <string name="countdown_answer_real_fall">Nie, to był upadek</string>
+
+    <string name="countdown_open_headline">Pomoc została wezwana</string>
+    <string name="countdown_open_body">Twoje kontakty alarmowe zostały powiadomione.</string>
+    <string name="countdown_retract">FAŁSZYWY ALARM</string>
+    <string name="countdown_retract_hint">dotknij, aby dać znać, że nic się nie stało</string>
+
+    <plurals name="countdown_announcement">
+        <item quantity="one">Wzywam pomoc za %1$d sekundę. Dotknij dużego przycisku, jeśli nic ci nie jest.</item>
+        <item quantity="few">Wzywam pomoc za %1$d sekundy. Dotknij dużego przycisku, jeśli nic ci nie jest.</item>
+        <item quantity="many">Wzywam pomoc za %1$d sekund. Dotknij dużego przycisku, jeśli nic ci nie jest.</item>
+        <item quantity="other">Wzywam pomoc za %1$d sekundy. Dotknij dużego przycisku, jeśli nic ci nie jest.</item>
+    </plurals>
+    <string name="countdown_open_announcement">Pomoc została wezwana. Dotknij dużego przycisku, jeśli to fałszywy alarm.</string>
+
+    <string name="countdown_notification_title">Czy to był upadek?</string>
+    <string name="countdown_notification_body">Dotknij, aby otworzyć. Guardian zaraz wezwie pomoc.</string>
+
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="health_rationale_title">Dlaczego Guardian prosi o dane zdrowotne</string>
+
+    <string name="health_rationale_body">Po wykryciu upadku Guardian odczytuje tętno z pięciu minut przed zdarzeniem i po nim oraz liczbę kroków z poprzedniej godziny. Te dwie liczby pomagają osobie, która przyjdzie z pomocą, zrozumieć, co się stało — czy poprzedzał to spacer i czy tętno przyspieszyło potem.</string>
+
+    <string name="health_rationale_retention">Guardian odczytuje je tylko po wykryciu upadku, nigdy w tle. Są zapisywane w tym telefonie razem ze zdarzeniem i nie trafiają do wiadomości wysyłanej do Twoich kontaktów. Możesz się na to nie zgodzić — cała reszta Guardiana będzie działać tak samo.</string>
+
+    <string name="incidents_map_label">Miejsce upadku</string>
+    <string name="incidents_map_unavailable">Na tym telefonie nie ma aplikacji z mapą, która mogłaby to pokazać.</string>
+    <string name="incidents_export_title">Wyślij kopię tego zdarzenia</string>
+    <string name="incidents_export_failed">Guardian nie mógł przygotować kopii tego zdarzenia.</string>
+
+</resources>

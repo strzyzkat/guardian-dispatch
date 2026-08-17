@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="settings_headline">Settings</string>
+
+    <string name="settings_diagnostics_title">Diagnostics</string>
+    <string name="settings_diagnostics_body">Technical detail for whoever helps you look after this phone. Nothing here needs anything from you.</string>
+    <string name="settings_diagnostics_open">Open diagnostics</string>
+
+    <string name="settings_done">Done</string>
+
+    <string name="settings_sensitivity_title">How carefully Guardian watches</string>
+    <string name="settings_sensitivity_low">Low — only obvious falls</string>
+    <string name="settings_sensitivity_balanced">Balanced — recommended</string>
+    <string name="settings_sensitivity_high">High — catches more, may ask more often</string>
+    <string name="settings_sensitivity_frail">Frail — the most careful setting</string>
+    <string name="settings_sensitivity_effect">This changes the next time Guardian starts watching. Turn it off and on again from the home screen to apply it now.</string>
+
+    <string name="settings_countdown_title">How long you have to say you are all right</string>
+    <string name="settings_countdown_body">After a fall, Guardian counts down before telling anybody. Longer gives you more time to reach the phone.</string>
+
+    <plurals name="settings_countdown_option">
+        <item quantity="one">%1$d second</item>
+        <item quantity="other">%1$d seconds</item>
+    </plurals>
+
+    <string name="settings_volume_title">How loud the alarm is</string>
+    <string name="settings_volume_quiet">Quiet</string>
+    <string name="settings_volume_medium">Medium</string>
+    <string name="settings_volume_loud">As loud as possible</string>
+    <string name="settings_volume_body">The alarm is also how somebody nearby knows to come. Use “Test the alarm” on the home screen to hear it.</string>
+
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_system">The same as the phone</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_polish">Polski</string>
+    <string name="settings_language_body">This changes Guardian only. The rest of the phone stays as it is.</string>
+
+    <string name="settings_language_follows_phone">Guardian speaks whichever language this phone is set to. To change it, change the phone\'s own language in its settings.</string>
+
+    <string name="settings_dormancy_title">Save battery when the phone is still</string>
+    <string name="settings_dormancy_body">Guardian rests while the phone is lying untouched and wakes as soon as it moves. Turning this off uses more battery and watches without a pause.</string>
+    <string name="settings_dormancy_on">Saving battery</string>
+    <string name="settings_dormancy_off">Always watching</string>
+
+    <string name="settings_privacy_title">Your information</string>
+    <string name="settings_privacy_body">Everything Guardian records stays on this phone. Nothing is sent anywhere except the messages you asked it to send.</string>
+    <string name="settings_delete">Delete everything Guardian has saved</string>
+    <string name="settings_delete_explain">This deletes your emergency contacts, your fall history and your movement recordings. It cannot be undone, and Guardian will stop watching.</string>
+    <string name="settings_delete_confirm">Yes, delete it all</string>
+    <string name="settings_delete_cancel">Keep my information</string>
+
+    <string name="settings_delete_done">Everything has been deleted. Guardian has stopped watching.</string>
+    <string name="settings_delete_partial">Some of it could not be deleted. Please try again.</string>
+
+    <string name="settings_not_saved">Guardian could not save that setting on this phone. It works now, but it will go back to what it was when the phone is switched off.</string>
+
+</resources>

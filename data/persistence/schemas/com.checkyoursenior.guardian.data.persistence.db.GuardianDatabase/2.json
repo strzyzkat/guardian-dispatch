@@ -1,0 +1,462 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 2,
+    "identityHash": "0a8bf689beb46fe0dd93f17877472fa5",
+    "entities": [
+      {
+        "tableName": "incidents",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`incident_id` TEXT NOT NULL, `outcome` TEXT NOT NULL, `detected_at_epoch_millis` INTEGER NOT NULL, `impact_epoch_millis` INTEGER NOT NULL, `verdict` TEXT NOT NULL, `battery_percent` INTEGER NOT NULL, `device_profile_id` TEXT NOT NULL, `trace_path` TEXT, `live_incident_id` TEXT, `refusal_reason` TEXT, `loc_latitude` REAL, `loc_longitude` REAL, `loc_accuracy_metres` REAL, `loc_epoch_millis` INTEGER, `loc_altitude_metres` REAL, `loc_provider` TEXT, `loc_is_stale` INTEGER, `vitals_heart_rate_before` INTEGER, `vitals_heart_rate_after` INTEGER, `vitals_heart_rate_samples_after` TEXT NOT NULL, `vitals_steps_in_prior_hour` INTEGER, `vitals_available` INTEGER NOT NULL, `vitals_unavailable_reason` TEXT, PRIMARY KEY(`incident_id`))",
+        "fields": [
+          {
+            "fieldPath": "incidentId",
+            "columnName": "incident_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "outcome",
+            "columnName": "outcome",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "detectedAtEpochMillis",
+            "columnName": "detected_at_epoch_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "impactEpochMillis",
+            "columnName": "impact_epoch_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "verdict",
+            "columnName": "verdict",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "batteryPercent",
+            "columnName": "battery_percent",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deviceProfileId",
+            "columnName": "device_profile_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "tracePath",
+            "columnName": "trace_path",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "liveIncidentId",
+            "columnName": "live_incident_id",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "refusalReason",
+            "columnName": "refusal_reason",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "location.latitude",
+            "columnName": "loc_latitude",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "location.longitude",
+            "columnName": "loc_longitude",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "location.accuracyMetres",
+            "columnName": "loc_accuracy_metres",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "location.epochMillis",
+            "columnName": "loc_epoch_millis",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "location.altitudeMetres",
+            "columnName": "loc_altitude_metres",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "location.provider",
+            "columnName": "loc_provider",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "location.isStale",
+            "columnName": "loc_is_stale",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "vitals.heartRateBpmBefore",
+            "columnName": "vitals_heart_rate_before",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "vitals.heartRateBpmAfter",
+            "columnName": "vitals_heart_rate_after",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "vitals.heartRateSamplesAfter",
+            "columnName": "vitals_heart_rate_samples_after",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "vitals.stepsInPriorHour",
+            "columnName": "vitals_steps_in_prior_hour",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "vitals.available",
+            "columnName": "vitals_available",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "vitals.unavailableReason",
+            "columnName": "vitals_unavailable_reason",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "incident_id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_incidents_detected_at_epoch_millis",
+            "unique": false,
+            "columnNames": [
+              "detected_at_epoch_millis"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_incidents_detected_at_epoch_millis` ON `${TABLE_NAME}` (`detected_at_epoch_millis`)"
+          },
+          {
+            "name": "index_incidents_outcome_detected_at_epoch_millis",
+            "unique": false,
+            "columnNames": [
+              "outcome",
+              "detected_at_epoch_millis"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_incidents_outcome_detected_at_epoch_millis` ON `${TABLE_NAME}` (`outcome`, `detected_at_epoch_millis`)"
+          }
+        ]
+      },
+      {
+        "tableName": "contacts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`contact_id` TEXT NOT NULL, `display_name` TEXT NOT NULL, `channel` TEXT NOT NULL, `address` TEXT NOT NULL, `priority` INTEGER NOT NULL, `verified_at_epoch_millis` INTEGER, `created_at_epoch_millis` INTEGER NOT NULL, PRIMARY KEY(`contact_id`))",
+        "fields": [
+          {
+            "fieldPath": "contactId",
+            "columnName": "contact_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "displayName",
+            "columnName": "display_name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "channel",
+            "columnName": "channel",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "address",
+            "columnName": "address",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "priority",
+            "columnName": "priority",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "verifiedAtEpochMillis",
+            "columnName": "verified_at_epoch_millis",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "createdAtEpochMillis",
+            "columnName": "created_at_epoch_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "contact_id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_contacts_priority_contact_id",
+            "unique": false,
+            "columnNames": [
+              "priority",
+              "contact_id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_contacts_priority_contact_id` ON `${TABLE_NAME}` (`priority`, `contact_id`)"
+          }
+        ]
+      },
+      {
+        "tableName": "dispatch_results",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `incident_id` TEXT NOT NULL, `alert_kind` TEXT NOT NULL, `success` INTEGER NOT NULL, `detail` TEXT NOT NULL, `attempted_at_epoch_millis` INTEGER NOT NULL, `attempt_number` INTEGER NOT NULL, `target_id` TEXT NOT NULL, `target_display_name` TEXT NOT NULL, `target_channel` TEXT NOT NULL, `target_address` TEXT NOT NULL, `target_priority` INTEGER NOT NULL, FOREIGN KEY(`incident_id`) REFERENCES `incidents`(`incident_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "incidentId",
+            "columnName": "incident_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "alertKind",
+            "columnName": "alert_kind",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "success",
+            "columnName": "success",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "detail",
+            "columnName": "detail",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "attemptedAtEpochMillis",
+            "columnName": "attempted_at_epoch_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "attemptNumber",
+            "columnName": "attempt_number",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "target.id",
+            "columnName": "target_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "target.displayName",
+            "columnName": "target_display_name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "target.channel",
+            "columnName": "target_channel",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "target.address",
+            "columnName": "target_address",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "target.priority",
+            "columnName": "target_priority",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_dispatch_results_incident_id_attempted_at_epoch_millis",
+            "unique": false,
+            "columnNames": [
+              "incident_id",
+              "attempted_at_epoch_millis"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_dispatch_results_incident_id_attempted_at_epoch_millis` ON `${TABLE_NAME}` (`incident_id`, `attempted_at_epoch_millis`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "incidents",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "incident_id"
+            ],
+            "referencedColumns": [
+              "incident_id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "rejected_candidates",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `rejected_at_epoch_millis` INTEGER NOT NULL, `suppression_reason` TEXT, `verdict` TEXT NOT NULL, `trace_path` TEXT)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rejectedAtEpochMillis",
+            "columnName": "rejected_at_epoch_millis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "suppressionReason",
+            "columnName": "suppression_reason",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "verdict",
+            "columnName": "verdict",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "tracePath",
+            "columnName": "trace_path",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_rejected_candidates_rejected_at_epoch_millis",
+            "unique": false,
+            "columnNames": [
+              "rejected_at_epoch_millis"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_rejected_candidates_rejected_at_epoch_millis` ON `${TABLE_NAME}` (`rejected_at_epoch_millis`)"
+          },
+          {
+            "name": "index_rejected_candidates_suppression_reason",
+            "unique": false,
+            "columnNames": [
+              "suppression_reason"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_rejected_candidates_suppression_reason` ON `${TABLE_NAME}` (`suppression_reason`)"
+          }
+        ]
+      },
+      {
+        "tableName": "settings",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `sensitivity_profile` TEXT NOT NULL, `countdown_seconds` INTEGER NOT NULL, `siren_volume_percent` INTEGER NOT NULL, `dormancy_enabled` INTEGER NOT NULL, `monitoring_enabled` INTEGER NOT NULL, `language_tag` TEXT, `subject_name` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sensitivityProfile",
+            "columnName": "sensitivity_profile",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "countdownSeconds",
+            "columnName": "countdown_seconds",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sirenVolumePercent",
+            "columnName": "siren_volume_percent",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dormancyEnabled",
+            "columnName": "dormancy_enabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "monitoringEnabled",
+            "columnName": "monitoring_enabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "languageTag",
+            "columnName": "language_tag",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "subjectName",
+            "columnName": "subject_name",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '0a8bf689beb46fe0dd93f17877472fa5')"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="onboarding_next">Dalej</string>
+    <string name="onboarding_back">Wróć</string>
+    <string name="onboarding_allow">Zezwól</string>
+    <string name="onboarding_skip">Na razie pomiń</string>
+    <string name="onboarding_why">Dlaczego?</string>
+    <string name="onboarding_why_collapse">Ukryj to</string>
+    <string name="onboarding_step_progress">Krok %1$d z %2$d</string>
+
+    <string name="onboarding_notifications_headline">Pozwól Guardianowi pokazać alarm</string>
+    <string name="onboarding_notifications_rationale">Żeby Guardian mógł pokazać Ci alarm.</string>
+    <string name="onboarding_notifications_why">Gdy Guardian uzna, że doszło do upadku, wyświetla duży ekran i daje 30 sekund na potwierdzenie, że nic Ci nie jest. Ten ekran przychodzi jako powiadomienie, więc bez tej zgody Guardian nie pokaże go wcale. To jedyna rzecz, bez której Guardian nie zadziała.</string>
+
+    <string name="onboarding_activity_headline">Pozwól odróżnić chodzenie od upadku</string>
+    <string name="onboarding_activity_rationale">Żeby Guardian odróżniał chodzenie od upadku.</string>
+    <string name="onboarding_activity_why">Wiedza o tym, że chwilę wcześniej trwał marsz, pomaga Guardianowi odróżnić prawdziwy upadek od telefonu upuszczonego na stół albo od trzęsącego autobusu. Bez tego Guardian nadal czuwa — ma tylko jedną przesłankę mniej.</string>
+
+    <string name="onboarding_location_headline">Pozwól kontaktom Cię odnaleźć</string>
+    <string name="onboarding_location_rationale">Żeby Twoje kontakty wiedziały, gdzie jesteś.</string>
+    <string name="onboarding_location_why">Gdy Guardian podniesie alarm, wysyła kontaktom link do mapy, żeby wiedziały, dokąd przyjść. Bez tego dostaną wiadomość, ale bez miejsca. Guardian nigdy nie wysyła Twojej lokalizacji w żadnym innym momencie.</string>
+
+    <string name="onboarding_background_location_headline">…także gdy Guardian jest zamknięty</string>
+    <string name="onboarding_background_location_rationale">Żeby Twoje kontakty wiedziały, gdzie jesteś, także gdy Guardian nie jest otwarty.</string>
+    <string name="onboarding_background_location_why">Upadki zdarzają się w trakcie zwykłych zajęć, a Guardian prawie nigdy nie jest wtedy aplikacją na ekranie. Bez tej zgody alarm podniesiony przy zamkniętym Guardianie nie będzie zawierał linku do mapy. Telefon poprosi Cię o wybranie opcji „Zezwalaj zawsze” na swoim własnym ekranie.</string>
+
+    <string name="onboarding_health_headline">Dodaj tętno do alarmu</string>
+    <string name="onboarding_health_rationale">Żeby Twoje kontakty wiedziały nie tylko gdzie, ale i jak się czujesz.</string>
+    <string name="onboarding_health_why">Jeśli nosisz zegarek lub opaskę zapisującą tętno, Guardian może dołączyć kilka ostatnich odczytów do alarmu. To całkowicie opcjonalne i nigdzie indziej nie jest wysyłane. Guardian działa dokładnie tak samo dobrze bez tego.</string>
+
+    <string name="onboarding_battery_headline">Nie pozwól wyłączyć Guardiana</string>
+    <string name="onboarding_battery_rationale">Żeby telefon nie zatrzymał Guardiana dla oszczędzania energii.</string>
+    <string name="onboarding_battery_why">Telefony zamykają aplikacje działające cały dzień, żeby oszczędzać baterię, a Guardian musi działać cały dzień, żeby się do czegokolwiek przydać. Guardian zużywa około 1–2 procent baterii na godzinę. Jeśli to pominiesz, Guardian będzie się uruchamiał ponownie, kiedy zdoła, ale mogą pojawić się przerwy.</string>
+
+    <string name="onboarding_battery_oem_heading">Ten telefon potrzebuje jeszcze jednej rzeczy</string>
+    <string name="onboarding_battery_oem_xiaomi">Telefony Xiaomi mają też własne ustawienie o nazwie Autostart. Guardian potrzebuje go włączonego, inaczej telefon zamknie go po zgaszeniu ekranu.</string>
+    <string name="onboarding_battery_oem_huawei">Telefony Huawei mają też listę „Aplikacje chronione”. Guardian musi się na niej znaleźć, inaczej telefon zamknie go po zablokowaniu ekranu.</string>
+    <string name="onboarding_battery_oem_samsung">Telefony Samsung usypiają aplikacje, których dawno nie otwierano. Guardian musi być z tego wyłączony, inaczej po spokojnym dniu przestanie czuwać.</string>
+    <string name="onboarding_battery_oem_oppo">Ten telefon ma też własne ustawienie baterii, osobne od powyższego. Guardian musi mieć tam pozwolenie na pracę w tle.</string>
+    <string name="onboarding_battery_oem_vivo">Telefony Vivo prowadzą własną listę aplikacji, które mogą pracować w tle. Guardian musi się na niej znaleźć.</string>
+
+    <string name="onboarding_sms_headline">Pozwól wysyłać SMS-y do kontaktów</string>
+    <string name="onboarding_sms_rationale">Żeby Guardian sam wysłał SMS, gdy Ty nie możesz.</string>
+    <string name="onboarding_sms_why">SMS dociera wtedy, gdy nic innego nie działa — nie potrzebuje internetu. Jeśli to pominiesz, Guardian nadal podniesie alarm: wyświetli gotową wiadomość na ekranie, a Ty dotkniesz raz, żeby ją wysłać. To dotknięcie robi różnicę — i może się zdarzyć, że nie zdołasz go wykonać.</string>
+
+    <string name="onboarding_welcome_headline">Guardian czuwa nad Tobą</string>
+    <string name="onboarding_welcome_body">Jeśli dojdzie do groźnego upadku, Guardian powiadomi wybrane przez Ciebie osoby — nawet jeśli nie sięgniesz po telefon.</string>
+    <string name="onboarding_welcome_next">Skonfiguruj Guardiana</string>
+
+    <string name="onboarding_how_headline">Jak to działa</string>
+    <string name="onboarding_how_step_watch">1. Guardian siedzi cicho w tle i wyczuwa, jak porusza się Twój telefon. Nie wchodzi w drogę i zużywa bardzo mało baterii.</string>
+    <string name="onboarding_how_step_ask">2. Jeśli uzna, że doszło do upadku, włącza alarm i pyta, czy wszystko w porządku. Masz 30 sekund, żeby potwierdzić, że nic Ci nie jest.</string>
+    <string name="onboarding_how_step_alert">3. Jeśli nie odpowiesz, wysyła SMS do wybranych osób i podaje im, gdzie jesteś.</string>
+
+    <string name="onboarding_sensitivity_headline">Jak ostrożny ma być Guardian?</string>
+    <string name="onboarding_profile_low">Niska</string>
+    <string name="onboarding_profile_low_body">Podnosi alarm tylko przy mocnym upadku. Najrzadziej niepokoi bez powodu i może przeoczyć powolne osunięcie się na podłogę.</string>
+    <string name="onboarding_profile_balanced">Zrównoważona</string>
+    <string name="onboarding_profile_balanced_body">Odpowiada większości osób. To dobre miejsce na początek, a zmienić można zawsze.</string>
+    <string name="onboarding_profile_high">Wysoka</string>
+    <string name="onboarding_profile_high_body">Wychwytuje także łagodniejsze upadki. Czasem trzeba będzie potwierdzić Guardianowi, że nic się nie stało.</string>
+    <string name="onboarding_profile_frail">Dla osoby słabszej</string>
+    <string name="onboarding_profile_frail_body">Dla kogoś, kto osuwa się powoli albo z trudem wstaje. Guardian jest tu najostrożniejszy i pyta częściej.</string>
+
+    <string name="onboarding_contacts_headline">Kogo ma powiadomić Guardian?</string>
+    <string name="onboarding_contacts_body">Dodaj przynajmniej jedną osobę. Guardian wyśle jej SMS, jeśli dojdzie do upadku, a Ty nie odpowiesz. W żadnym innym momencie nikt nie jest powiadamiany.</string>
+    <string name="onboarding_contacts_name_label">Imię tej osoby</string>
+    <string name="onboarding_contacts_number_label">Numer komórkowy tej osoby</string>
+    <string name="onboarding_contacts_add">Dodaj tę osobę</string>
+    <string name="onboarding_contacts_pick">Wybierz z moich kontaktów</string>
+    <string name="onboarding_contacts_remove_short">Usuń</string>
+
+    <string name="onboarding_contacts_remove">Usuń z listy — %1$s</string>
+    <string name="onboarding_contacts_gate">Guardian potrzebuje przynajmniej jednej osoby do powiadomienia. Dodaj kogoś powyżej, żeby przejść dalej.</string>
+
+    <string name="onboarding_contacts_write_failed">Guardian nie mógł zapisać tej osoby na tym telefonie. Spróbuj ponownie.</string>
+
+    <string name="onboarding_contacts_read_failed">Guardian nie może odczytać osób zapisanych na tym telefonie, więc nie wie, czy ktoś już został dodany. Spróbuj ponownie.</string>
+
+    <string name="onboarding_selftest_headline">Sprawdźmy, że to działa</string>
+    <string name="onboarding_selftest_body">Guardian może udać, że doszło do upadku, żeby pokazać dokładnie, co się wtedy dzieje. Rozlegnie się alarm i pojawi duży ekran — dotknij go, żeby potwierdzić, że nic Ci nie jest. Nikt nie dostanie SMS-a.</string>
+    <string name="onboarding_selftest_run">Wypróbuj teraz</string>
+    <string name="onboarding_selftest_run_again">Wypróbuj jeszcze raz</string>
+    <string name="onboarding_selftest_running">Zaraz rozlegnie się alarm. Dotknij dużego przycisku, żeby potwierdzić, że nic Ci nie jest.</string>
+    <string name="onboarding_selftest_preview_lead">Gdyby nie to dotknięcie, poszłaby taka wiadomość:</string>
+    <string name="onboarding_selftest_finish">Guardian jest gotowy</string>
+    <string name="onboarding_selftest_no_sensors">Ten telefon nie ma czujnika ruchu, którego potrzebuje Guardian, więc nie ma czego wypróbować.</string>
+    <string name="onboarding_selftest_not_monitoring">Guardian jeszcze nie czuwa. Dokończ konfigurację, a potem wypróbuj to z ekranu głównego.</string>
+
+    <string name="onboarding_selftest_contacts_unreadable">Guardian nie może odczytać Twoich kontaktów alarmowych, więc nie ma komu wysłać wiadomości testowej.</string>
+    <string name="onboarding_selftest_no_contacts">Guardian nie ma komu wysłać wiadomości testowej. Wróć i dodaj kontakt alarmowy.</string>
+    <string name="onboarding_selftest_busy">Guardian zajmuje się właśnie prawdziwym alarmem. Spróbuj ponownie za chwilę.</string>
+
+    <string name="onboarding_selftest_time_not_saved">Ten telefon nie zapisał czasu tego sprawdzenia, więc ekran główny go nie pokaże.</string>
+
+</resources>

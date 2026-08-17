@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="countdown_channel_name">Fall alert</string>
+    <string name="countdown_channel_description">The full-screen alert shown when a fall is detected. Silencing this channel can prevent Guardian from reaching you.</string>
+
+    <string name="countdown_headline">Did you fall?</string>
+    <string name="countdown_calling_help_in">Calling help in</string>
+
+    <plurals name="countdown_seconds_label">
+        <item quantity="one">second</item>
+        <item quantity="other">seconds</item>
+    </plurals>
+    <string name="countdown_cancel">I\'M OK</string>
+    <string name="countdown_cancel_hint">tap to cancel</string>
+    <string name="countdown_dispatch_now">Call help NOW</string>
+
+    <string name="countdown_answer_headline">Guardian did not call anyone.</string>
+    <string name="countdown_answer_question">Was that a false alarm?</string>
+    <string name="countdown_answer_false_alarm">Yes, a false alarm</string>
+    <string name="countdown_answer_real_fall">No, I did fall</string>
+
+    <string name="countdown_open_headline">Help has been called</string>
+    <string name="countdown_open_body">Your emergency contacts have been alerted.</string>
+    <string name="countdown_retract">FALSE ALARM</string>
+    <string name="countdown_retract_hint">tap to tell them you are OK</string>
+
+    <plurals name="countdown_announcement">
+        <item quantity="one">Calling help in %1$d second. Tap the large button if you are OK.</item>
+        <item quantity="other">Calling help in %1$d seconds. Tap the large button if you are OK.</item>
+    </plurals>
+    <string name="countdown_open_announcement">Help has been called. Tap the large button if it was a false alarm.</string>
+
+    <string name="countdown_notification_title">Did you fall?</string>
+    <string name="countdown_notification_body">Tap to open. Guardian is about to call for help.</string>
+
+</resources>

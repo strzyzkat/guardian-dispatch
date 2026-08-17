@@ -1,0 +1,42 @@
+name: guardian
+
+services:
+  jvm:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: jvm
+    platform: linux/amd64
+    working_dir: /workspace/app-project
+    volumes:
+      - "../..:/workspace"
+      - "gradle-cache:/gradle-cache"
+      - "./local.properties.container:/workspace/app-project/local.properties:ro"
+    command: >
+      bash -lc "./scripts/verify-contract.sh
+      && ./scripts/check-purity.sh
+      && ./scripts/check-no-emergency-dial.sh
+      && ./gradlew check koverVerify --no-daemon --no-parallel --max-workers=2
+      -Dorg.gradle.jvmargs='-Xmx2500m -XX:MaxMetaspaceSize=768m -Dfile.encoding=UTF-8'
+      -Dkotlin.daemon.jvmargs='-Xmx1200m'
+      --project-cache-dir /tmp/guardian-project-cache"
+
+  emulator:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: emulator
+    platform: linux/amd64
+    devices:
+      - "/dev/kvm"
+    working_dir: /workspace/app-project
+    volumes:
+      - "../..:/workspace"
+      - "gradle-cache:/gradle-cache"
+      - "./local.properties.container:/workspace/app-project/local.properties:ro"
+    command: >
+      bash -lc "docker/preflight.sh
+      && ./gradlew ciGroupDebugAndroidTest --no-daemon --project-cache-dir /tmp/guardian-project-cache"
+
+volumes:
+  gradle-cache: {}

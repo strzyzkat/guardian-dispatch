@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="incidents_headline">What has happened</string>
+    <string name="incidents_empty">Nothing has happened. Guardian has not had to tell anybody anything.</string>
+
+    <string name="incidents_filter_all">Everything</string>
+
+    <string name="incidents_none_of_that_kind">Nothing of that kind has happened. Tap Everything to see the rest.</string>
+
+    <string name="incidents_unavailable">Guardian cannot open your history on this phone. It is still watching for falls.</string>
+
+    <plurals name="incidents_unreadable_rows">
+        <item quantity="one">One more thing happened that this version of Guardian cannot show you.</item>
+        <item quantity="other">%1$d more things happened that this version of Guardian cannot show you.</item>
+    </plurals>
+
+    <string name="incidents_could_not_open">Guardian could not open that one. Try another, or try again later.</string>
+
+    <string name="incidents_back">Done</string>
+
+    <string name="incidents_outcome_counting">Was counting down</string>
+    <string name="incidents_outcome_dispatched">Your contacts were told</string>
+    <string name="incidents_outcome_cancelled">You said you were all right</string>
+    <string name="incidents_outcome_retracted">You said it was a false alarm</string>
+    <string name="incidents_outcome_refused">Already dealing with a fall</string>
+
+    <string name="incidents_had_location">Your alert said where you were</string>
+    <string name="incidents_no_location">Your alert could not say where you were</string>
+
+    <string name="incidents_reason_unknown">%1$s — no reason was recorded.</string>
+    <string name="incidents_reason_sent">%1$s was sent a message.</string>
+    <string name="incidents_reason_notification_posted">Guardian asked you to text %1$s yourself.</string>
+    <string name="incidents_reason_alarm_started">The alarm on this phone was started.</string>
+    <string name="incidents_reason_alarm_already_sounding">The alarm on this phone was already sounding.</string>
+    <string name="incidents_reason_refused_phone_call">Guardian never rings anybody automatically, so %1$s was not called.</string>
+    <string name="incidents_reason_rate_limited">%1$s had just been told about another fall, so they were not told again.</string>
+    <string name="incidents_reason_channel_not_in_build">Guardian cannot reach %1$s the way they are saved.</string>
+    <string name="incidents_reason_sms_permission_denied">Guardian was not allowed to send text messages, so %1$s was not texted.</string>
+    <string name="incidents_reason_no_telephony">This phone cannot send text messages, so %1$s was not texted.</string>
+    <string name="incidents_reason_no_number_saved">%1$s has no number saved, so there was nothing to send to.</string>
+    <string name="incidents_reason_send_failed">The message to %1$s would not go.</string>
+    <string name="incidents_reason_channel_threw">Something went wrong inside Guardian while telling %1$s.</string>
+    <string name="incidents_reason_channel_timed_out">Telling %1$s took too long, so Guardian moved on.</string>
+
+    <string name="incidents_fact_walking_before">You were walking just before it happened.</string>
+    <string name="incidents_fact_fell_freely">You were falling for about %1$s seconds before you landed.</string>
+    <string name="incidents_fact_fell_a_distance">You went down about %1$s metres.</string>
+    <string name="incidents_fact_landed_hard">You landed hard — about %1$s times your normal weight.</string>
+    <string name="incidents_fact_position_changed">Your position changed by about %1$s degrees.</string>
+    <string name="incidents_fact_stayed_still">Afterwards you stayed still about %1$s%% of the time.</string>
+    <string name="incidents_fact_not_a_dropped_phone">This did not look like a phone being dropped.</string>
+
+    <string name="incidents_detail_headline">What happened</string>
+    <string name="incidents_detail_headline_why">Why Guardian thought you fell</string>
+    <string name="incidents_detail_headline_where">Where you were</string>
+    <string name="incidents_detail_no_story">Guardian could not measure much about this one.</string>
+    <string name="incidents_detail_location">Guardian had you at %1$s, give or take %2$d metres.</string>
+
+    <string name="incidents_detail_location_last_known">Guardian last knew you were near %1$s, give or take %2$d metres. This is from before the fall, so it may be out of date.</string>
+    <string name="incidents_detail_show_on_map">Show this on a map</string>
+    <string name="incidents_detail_export">Save a copy of this incident</string>
+    <string name="incidents_detail_attempts">Who Guardian told</string>
+    <string name="incidents_detail_no_attempts">Nobody was told about this.</string>
+
+    <string name="incidents_detail_attempts_unavailable">Guardian cannot read who was told about this one.</string>
+    <string name="incidents_detail_battery">The battery was at %1$d%% at the time</string>
+    <string name="incidents_detail_has_trace">Guardian kept a recording of the movement.</string>
+
+    <string name="incidents_detail_retry">This was try number %1$d.</string>
+
+</resources>

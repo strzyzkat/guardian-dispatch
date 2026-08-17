@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="contacts_headline">Kogo powiadomić</string>
+    <string name="contacts_body">Jeśli dojdzie do groźnego upadku, Guardian powiadomi te osoby w tej kolejności. Pierwsza osoba na liście dostanie wiadomość jako pierwsza.</string>
+    <string name="contacts_empty">Jeszcze nikogo. Dodaj przynajmniej jedną osobę, żeby Guardian miał kogo powiadomić.</string>
+
+    <string name="contacts_read_failed">Guardian nie może otworzyć listy kontaktów na tym telefonie i nie pokaże, kto jest zapisany. Guardian nadal czuwa nad upadkami.</string>
+
+    <string name="contacts_write_failed">Guardian nie mógł zapisać tej zmiany na tym telefonie. Guardian nadal czuwa nad upadkami.</string>
+
+    <string name="contacts_stale_row">Nie udało się usunąć starego numeru (%1$s). Guardian spróbowałby go jako pierwszego — usuń go poniżej.</string>
+
+    <string name="contacts_name_label">Imię tej osoby</string>
+    <string name="contacts_number_label">Numer komórkowy tej osoby</string>
+    <string name="contacts_add">Dodaj tę osobę</string>
+    <string name="contacts_save">Zapisz zmiany</string>
+    <string name="contacts_cancel">Anuluj</string>
+    <string name="contacts_back">Gotowe</string>
+
+    <string name="contacts_remove">Usuń z listy — %1$s</string>
+    <string name="contacts_edit">Zmień dane — %1$s</string>
+    <string name="contacts_move_up">Przenieś wyżej — %1$s</string>
+    <string name="contacts_move_down">Przenieś niżej — %1$s</string>
+    <string name="contacts_verify">Wyślij wiadomość testową — %1$s</string>
+
+    <string name="contacts_verified">Wiadomość testowa potwierdzona %1$s</string>
+    <string name="contacts_unverified">Jeszcze nietestowane</string>
+    <string name="contacts_verify_short">Wyślij wiadomość testową</string>
+
+    <string name="contacts_verify_explanation">Wiadomość testowa sama mówi, że to tylko test. Wyślij ją, żeby wiedzieć, że dociera.</string>
+
+    <string name="contacts_verify_sent">Wysłana. Poproś tę osobę, żeby potwierdziła, że dotarła.</string>
+    <string name="contacts_verify_no_permission">Guardian nie ma jeszcze zgody na wysyłanie SMS-ów. Dokończ konfigurację, aby jej udzielić.</string>
+    <string name="contacts_verify_no_telephony">Ten telefon nie może wysyłać SMS-ów.</string>
+    <string name="contacts_verify_failed">Wiadomość nie poszła. Spróbuj jeszcze raz.</string>
+
+</resources>

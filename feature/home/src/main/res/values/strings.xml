@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="home_status_monitoring">Guardian is watching</string>
+    <string name="home_status_paused">Paused by you</string>
+    <string name="home_status_degraded">Watching, but not at full strength</string>
+    <string name="home_status_problem">Guardian is NOT watching</string>
+
+    <string name="home_status_icon_monitoring">Watching</string>
+    <string name="home_status_icon_paused">Paused</string>
+    <string name="home_status_icon_degraded">Warning</string>
+    <string name="home_status_icon_problem">Not watching</string>
+
+    <string name="home_paused_sub">Tap to resume</string>
+    <string name="home_resume">Start watching again</string>
+
+    <string name="home_last_check_never">The alarm has not been tested yet</string>
+    <string name="home_last_check">Alarm last tested %1$s</string>
+    <string name="home_battery_unknown">Battery use not measured yet</string>
+    <string name="home_battery">About %1$s%% of the battery an hour</string>
+
+    <string name="home_test_alarm">Test the alarm</string>
+
+    <string name="home_selftest_no_sensors">This phone has no movement sensor, so there is nothing to test.</string>
+    <string name="home_selftest_not_monitoring">Guardian is not watching at the moment, so there is nothing to test.</string>
+
+    <string name="home_selftest_no_contacts">Guardian has nobody to send a test message to. Add an emergency contact, then try again.</string>
+
+    <string name="home_selftest_contacts_unreadable">Guardian cannot read your emergency contacts, so it has nobody to send a test message to.</string>
+    <string name="home_selftest_busy">Guardian is dealing with a real alarm right now. Try again in a moment.</string>
+
+    <string name="home_finish_setup">Finish setting up</string>
+
+    <string name="home_contacts">Who to tell</string>
+
+    <string name="home_history">What has happened</string>
+
+    <string name="home_settings">Settings</string>
+
+    <string name="home_reason_paused_by_user">You turned Guardian off.</string>
+
+    <string name="home_reason_no_vitals_source">Your alert will not include your heart rate. This phone has no health app Guardian can read.</string>
+    <string name="home_reason_coarse_location_only">Your alert will say roughly where you are, not exactly. Turn on Precise location for Guardian to improve it.</string>
+    <string name="home_reason_no_barometer">This phone has no air-pressure sensor, so Guardian cannot tell a fall from a sharp sit-down quite as well.</string>
+    <string name="home_reason_no_gyroscope">This phone cannot sense turning, so Guardian has less to go on.</string>
+    <string name="home_reason_sensor_rate_capped">This phone reports movement more slowly than Guardian would like.</string>
+    <string name="home_reason_sensor_lost">One of the phone\'s sensors stopped reporting.</string>
+
+    <string name="home_reason_enabled_flag_not_saved">Guardian is watching now, but could not save that setting. If you switch this phone off, open Guardian again afterwards.</string>
+    <string name="home_reason_no_accelerometer">This phone cannot sense movement at all, so Guardian cannot detect falls.</string>
+    <string name="home_reason_permission_revoked">Guardian lost a permission it needs. Please grant it again.</string>
+    <string name="home_reason_stream_stale">The phone has stopped reporting movement.</string>
+    <string name="home_reason_service_restarted">Guardian restarted itself and is watching again.</string>
+    <string name="home_reason_start_not_allowed">The phone would not let Guardian start. Allowing it to run in the background will fix this.</string>
+    <string name="home_reason_monitor_failed">Guardian has stopped working. Restarting the app should fix it.</string>
+
+    <string name="home_reason_contacts_unreadable">Guardian cannot read your emergency contacts, so it has nobody to tell. Open Who to tell.</string>
+
+    <string name="home_gap_no_gait_context">Guardian cannot tell when you are walking, so it may mistake rough journeys for falls.</string>
+    <string name="home_gap_no_location_in_alert">Your alert will not say where you are.</string>
+    <string name="home_gap_no_location_when_closed">Your alert will not say where you are unless Guardian is open.</string>
+    <string name="home_gap_no_vitals_in_alert">Your alert will not include your heart rate.</string>
+
+    <string name="home_gap_no_contacts">Guardian has nobody to tell. Add someone so it can call for help.</string>
+    <string name="home_gap_may_be_killed">This phone may switch Guardian off to save battery.</string>
+    <string name="home_gap_sms_needs_a_tap">Guardian cannot send the message on its own — you will have to tap Send.</string>
+
+</resources>

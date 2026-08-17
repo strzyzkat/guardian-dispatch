@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_back">Go back</string>
+    <string name="onboarding_allow">Allow</string>
+    <string name="onboarding_skip">Skip for now</string>
+    <string name="onboarding_why">Why?</string>
+    <string name="onboarding_why_collapse">Hide this</string>
+    <string name="onboarding_step_progress">Step %1$d of %2$d</string>
+
+    <string name="onboarding_notifications_headline">Let Guardian show you the alarm</string>
+    <string name="onboarding_notifications_rationale">So we can show you the alarm.</string>
+    <string name="onboarding_notifications_why">When Guardian thinks you have fallen, it puts a big screen in front of you with 30 seconds to say you are fine. That screen arrives as a notification, so without this Guardian cannot show it to you at all. This is the one thing Guardian cannot work without.</string>
+
+    <string name="onboarding_activity_headline">Let Guardian tell walking from falling</string>
+    <string name="onboarding_activity_rationale">So we can tell walking from falling.</string>
+    <string name="onboarding_activity_why">Knowing you were walking a moment ago helps Guardian tell a real fall from a phone dropped on a table, or from a bumpy bus ride. Without it Guardian still watches for falls, it just has one less thing to go on.</string>
+
+    <string name="onboarding_location_headline">Let your contacts find you</string>
+    <string name="onboarding_location_rationale">So your contacts know where you are.</string>
+    <string name="onboarding_location_why">If Guardian raises the alarm, it sends your contacts a map link so they know where to come. Without it they get the message but not the place. Guardian never sends your location at any other time.</string>
+
+    <string name="onboarding_background_location_headline">…even when Guardian is closed</string>
+    <string name="onboarding_background_location_rationale">So your contacts know where you are, even when Guardian is not open.</string>
+    <string name="onboarding_background_location_why">Falls happen when you are doing something else, and Guardian is almost never the app on your screen at the time. Without this, an alarm raised while Guardian is closed carries no map link. Your phone will ask you to choose “Allow all the time” on its own screen.</string>
+
+    <string name="onboarding_health_headline">Add your heart rate to the alarm</string>
+    <string name="onboarding_health_rationale">So your contacts know how you are, not only where.</string>
+    <string name="onboarding_health_why">If you use a watch or a band that records your heart rate, Guardian can include the last few readings when it raises the alarm. This is entirely optional and it is never sent anywhere else. Guardian works exactly as well without it.</string>
+
+    <string name="onboarding_battery_headline">Keep Guardian running</string>
+    <string name="onboarding_battery_rationale">So your phone does not stop Guardian to save power.</string>
+    <string name="onboarding_battery_why">Phones close apps that run all day to save battery, and Guardian has to run all day to be any use. Guardian uses about 1 to 2 per cent of your battery an hour. If you skip this, Guardian will restart itself when it can, but there may be gaps.</string>
+
+    <string name="onboarding_battery_oem_heading">Your phone needs one more thing</string>
+    <string name="onboarding_battery_oem_xiaomi">Xiaomi phones also have their own setting called Autostart. Guardian needs it switched on, or the phone will close it when the screen goes off.</string>
+    <string name="onboarding_battery_oem_huawei">Huawei phones also have a list called Protected apps. Guardian needs to be on it, or the phone will close it when the screen locks.</string>
+    <string name="onboarding_battery_oem_samsung">Samsung phones also put apps you have not opened lately to sleep. Guardian needs to be left out of that, or it will stop watching after a quiet day.</string>
+    <string name="onboarding_battery_oem_oppo">This phone also has its own battery setting, separate from the one above. Guardian needs to be allowed to run in the background there too.</string>
+    <string name="onboarding_battery_oem_vivo">Vivo phones also keep their own list of apps allowed to run in the background. Guardian needs to be on it.</string>
+
+    <string name="onboarding_sms_headline">Let Guardian text your contacts</string>
+    <string name="onboarding_sms_rationale">So Guardian can text your contacts by itself when you cannot.</string>
+    <string name="onboarding_sms_why">A text message gets through when nothing else does — no internet needed. If you skip this, Guardian still raises the alarm: it puts the message on your screen ready to send, and you tap once to send it. That tap is the difference, and you may not be able to make it.</string>
+
+    <string name="onboarding_welcome_headline">Guardian watches out for you</string>
+    <string name="onboarding_welcome_body">If you have a bad fall, Guardian tells the people you choose — even if you cannot reach your phone.</string>
+    <string name="onboarding_welcome_next">Set up Guardian</string>
+
+    <string name="onboarding_how_headline">How it works</string>
+    <string name="onboarding_how_step_watch">1. Guardian sits quietly in the background and feels how your phone moves. It stays out of your way and uses very little battery.</string>
+    <string name="onboarding_how_step_ask">2. If it thinks you have fallen, it sounds an alarm and asks if you are alright. You have 30 seconds to say you are fine.</string>
+    <string name="onboarding_how_step_alert">3. If you do not answer, it texts the people you chose and tells them where you are.</string>
+
+    <string name="onboarding_sensitivity_headline">How careful should Guardian be?</string>
+    <string name="onboarding_profile_low">Low</string>
+    <string name="onboarding_profile_low_body">Only raises the alarm for a hard fall. Least likely to bother you by mistake, and may miss a gentle slide to the floor.</string>
+    <string name="onboarding_profile_balanced">Balanced</string>
+    <string name="onboarding_profile_balanced_body">Suits most people. This is a good place to start, and you can change it whenever you like.</string>
+    <string name="onboarding_profile_high">High</string>
+    <string name="onboarding_profile_high_body">Catches softer falls too. You may occasionally have to tell Guardian you are fine when you have not fallen.</string>
+    <string name="onboarding_profile_frail">Frail</string>
+    <string name="onboarding_profile_frail_body">For someone who falls slowly or cannot get up easily. Guardian is most careful here, and asks more often.</string>
+
+    <string name="onboarding_contacts_headline">Who should Guardian tell?</string>
+    <string name="onboarding_contacts_body">Add at least one person. Guardian texts them if you have a fall and cannot answer. Nobody is contacted at any other time.</string>
+    <string name="onboarding_contacts_name_label">Their name</string>
+    <string name="onboarding_contacts_number_label">Their mobile number</string>
+    <string name="onboarding_contacts_add">Add this person</string>
+    <string name="onboarding_contacts_pick">Choose from my contacts</string>
+    <string name="onboarding_contacts_remove_short">Remove</string>
+    <string name="onboarding_contacts_remove">Remove %1$s</string>
+    <string name="onboarding_contacts_gate">Guardian needs at least one person to tell. Add someone above to carry on.</string>
+
+    <string name="onboarding_contacts_write_failed">Guardian could not save that person on this phone. Please try again.</string>
+
+    <string name="onboarding_contacts_read_failed">Guardian cannot read the people saved on this phone, so it cannot tell whether you have added anyone yet. Please try again.</string>
+
+    <string name="onboarding_selftest_headline">Let\'s make sure it works</string>
+    <string name="onboarding_selftest_body">Guardian can pretend you have fallen, so you can see exactly what happens. The alarm will sound and the big screen will appear — tap it to say you are fine. Nobody is texted.</string>
+    <string name="onboarding_selftest_run">Try it now</string>
+    <string name="onboarding_selftest_run_again">Try it again</string>
+    <string name="onboarding_selftest_running">The alarm is about to sound. Tap the big button to say you are fine.</string>
+    <string name="onboarding_selftest_preview_lead">If you had not tapped, we would have sent this:</string>
+    <string name="onboarding_selftest_finish">Guardian is ready</string>
+    <string name="onboarding_selftest_no_sensors">This phone does not have the movement sensor Guardian needs, so there is nothing to try.</string>
+    <string name="onboarding_selftest_not_monitoring">Guardian is not watching yet. Finish setting up, then try this from the main screen.</string>
+
+    <string name="onboarding_selftest_no_contacts">Guardian has nobody to send a test message to. Go back and add an emergency contact.</string>
+
+    <string name="onboarding_selftest_contacts_unreadable">Guardian cannot read your emergency contacts, so it has nobody to send a test message to.</string>
+    <string name="onboarding_selftest_busy">Guardian is dealing with a real alarm right now. Try this again in a moment.</string>
+
+    <string name="onboarding_selftest_time_not_saved">This phone would not save the time of this check, so the main screen will not show it.</string>
+
+</resources>

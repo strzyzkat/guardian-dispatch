@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="monitor_channel_status_name">Monitoring status</string>
+    <string name="monitor_channel_status_description">A quiet, permanent notice showing whether Guardian is watching. Android requires it while Guardian runs.</string>
+    <string name="monitor_channel_problem_name">Guardian has stopped watching</string>
+    <string name="monitor_channel_problem_description">An urgent alert for when Guardian can no longer detect a fall. Turning this off means you will not be told.</string>
+
+    <string name="monitor_status_monitoring">Guardian is watching</string>
+    <string name="monitor_status_paused">Paused by you</string>
+    <string name="monitor_status_degraded">Watching, but not at full strength</string>
+    <string name="monitor_status_problem">Guardian is NOT watching</string>
+
+    <string name="monitor_detail_paused_by_user">Tap to resume</string>
+    <string name="monitor_detail_no_barometer">This phone has no pressure sensor</string>
+
+    <string name="monitor_detail_coarse_location_only">Location is approximate, not precise</string>
+    <string name="monitor_detail_no_vitals_source">No health app to read a heart rate from</string>
+    <string name="monitor_detail_no_gyroscope">This phone has no rotation sensor</string>
+    <string name="monitor_detail_sensor_rate_capped">This phone reads its motion sensor slowly</string>
+    <string name="monitor_detail_sensor_lost">One of this phone\'s sensors stopped responding</string>
+
+    <string name="monitor_detail_enabled_flag_not_saved">Guardian may not restart itself if this phone is switched off</string>
+    <string name="monitor_detail_no_accelerometer">Guardian cannot use this phone\'s motion sensor</string>
+    <string name="monitor_detail_permission_revoked">Guardian lost permission to read the motion sensor</string>
+    <string name="monitor_detail_stream_stale">The motion sensor has stopped sending readings</string>
+    <string name="monitor_detail_service_restarted">This phone stopped Guardian. It has been restarted</string>
+    <string name="monitor_detail_start_not_allowed">This phone would not let Guardian start</string>
+    <string name="monitor_detail_monitor_failed">Guardian ran into a problem. Please open it</string>
+
+    <string name="monitor_detail_unknown">Open Guardian to see why</string>
+
+</resources>

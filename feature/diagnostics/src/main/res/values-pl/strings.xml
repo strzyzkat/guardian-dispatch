@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string name="diagnostics_headline">Diagnostyka</string>
+    <string name="diagnostics_back">Gotowe</string>
+    <string name="diagnostics_running">Guardian działa.</string>
+    <string name="diagnostics_not_running">Guardian nie działa, więc nic poniżej nie jest mierzone.</string>
+    <string name="diagnostics_engine_state">Stan silnika</string>
+    <string name="diagnostics_sensitivity">Czułość</string>
+    <string name="diagnostics_sensitivity_clamped">Ustawiono %1$s, ale ten telefon nie ma żyroskopu, więc Guardian czuwa mniej czule.</string>
+
+    <string name="diagnostics_row">%1$s: %2$s</string>
+
+    <string name="diagnostics_sensors">Czujniki</string>
+    <string name="diagnostics_channel_accelerometer">Akcelerometr</string>
+    <string name="diagnostics_channel_gyroscope">Żyroskop</string>
+    <string name="diagnostics_channel_pressure">Barometr</string>
+    <string name="diagnostics_channel_linear_acceleration">Przyspieszenie liniowe</string>
+    <string name="diagnostics_channel_gravity">Wektor grawitacji</string>
+    <string name="diagnostics_channel_step_detector">Detektor kroków</string>
+    <string name="diagnostics_channel_significant_motion">Znaczący ruch</string>
+    <string name="diagnostics_rate">%1$s z %2$s</string>
+    <string name="diagnostics_absent">brak w tym telefonie</string>
+
+    <string name="diagnostics_tiers">Tryby próbkowania</string>
+    <string name="diagnostics_tier_dormant">Uśpiony</string>
+    <string name="diagnostics_tier_vigilant">Czuwający</string>
+    <string name="diagnostics_tier_armed">Gotowy</string>
+    <string name="diagnostics_window">Mierzone przez</string>
+
+    <plurals name="diagnostics_days">
+        <item quantity="one">%1$d dzień</item>
+        <item quantity="few">%1$d dni</item>
+        <item quantity="many">%1$d dni</item>
+        <item quantity="other">%1$d dnia</item>
+    </plurals>
+
+    <string name="diagnostics_counters">Liczniki</string>
+    <string name="diagnostics_samples">Przetworzone próbki</string>
+    <string name="diagnostics_dropped">Pominięte próbki</string>
+    <string name="diagnostics_batches">Dostarczone paczki</string>
+    <string name="diagnostics_batch_size">Rozmiar paczki min / śr. / maks.</string>
+    <string name="diagnostics_firings">Wyzwolenia harmonogramu</string>
+    <string name="diagnostics_wakeups">Szacowane wybudzenia</string>
+    <string name="diagnostics_drain">Zużycie baterii</string>
+
+    <string name="diagnostics_rejections">Odrzucone kandydatury</string>
+
+    <string name="diagnostics_failures">Awarie komponentów</string>
+    <string name="diagnostics_components_asked">Raportujące komponenty</string>
+    <string name="diagnostics_failures_none">Żaden z nich nie zgłosił awarii.</string>
+    <string name="diagnostics_rejections_none">Silnik niczego jeszcze nie odrzucił.</string>
+    <string name="diagnostics_rejections_unavailable">Nie udało się odczytać bazy zdarzeń.</string>
+
+    <string name="diagnostics_rejection_head">%1$s — %2$s</string>
+    <string name="diagnostics_reason_unrecorded">powód niezapisany przez tę wersję</string>
+    <string name="diagnostics_rejection_confidence">upadek %1$s / upuszczenie %2$s</string>
+    <string name="diagnostics_rejection_trace">Dla tej kandydatury zachowano zapis ruchu.</string>
+
+    <string name="diagnostics_stream">Strumień próbek</string>
+    <string name="diagnostics_delivered">Dostarczone / przetworzone</string>
+    <string name="diagnostics_delivered_value">%1$s / %2$s</string>
+    <string name="diagnostics_batching">Grupowanie sprzętowe</string>
+    <string name="diagnostics_yes">tak</string>
+    <string name="diagnostics_no">nie</string>
+    <string name="diagnostics_out_of_order">Przestawione znaczniki czasu</string>
+    <string name="diagnostics_clock_resyncs">Resynchronizacje zegara czujnika</string>
+    <string name="diagnostics_clock_offset">Przesunięcie zegara czujnika</string>
+    <string name="diagnostics_escalation_latency">Eskalacja ostatnia / p95</string>
+    <string name="diagnostics_escalation_latency_value">%1$s / %2$s</string>
+    <string name="diagnostics_escalations">Eskalacje zaobserwowane / niezaobserwowane</string>
+    <string name="diagnostics_escalations_value">%1$s / %2$s</string>
+    <string name="diagnostics_last_report">Ostatni komunikat</string>
+    <string name="diagnostics_refused">Upadki bez obsługi</string>
+    <string name="diagnostics_refused_none">Żaden potwierdzony upadek nie został pominięty.</string>
+    <string name="diagnostics_refused_row">Upadek %1$s</string>
+    <string name="diagnostics_refused_value">%1$s, wstrzymany przez %2$s</string>
+    <string name="diagnostics_refused_no_verdict"> (werdykt niezapisany)</string>
+    <string name="diagnostics_refused_unavailable">Nie można odczytać bazy zdarzeń.</string>
+</resources>
